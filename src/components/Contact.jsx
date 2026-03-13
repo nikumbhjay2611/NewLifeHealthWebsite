@@ -10,9 +10,9 @@ const CONTACT_EMAIL = 'anilsjadhav353@gmail.com';
 //      {{from_name}}, {{from_email}}, {{phone}}, {{subject}}, {{message}}, {{to_email}}
 // 4. Note the TEMPLATE_ID and PUBLIC_KEY
 // 5. Replace the placeholders below:
-const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';   // e.g. 'service_abc123'
-const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';  // e.g. 'template_xyz789'
-const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';   // e.g. 'user_xxxxxxxxxxxxxxx'
+// const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';   // e.g. 'service_abc123'
+// const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';  // e.g. 'template_xyz789'
+// const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';   // e.g. 'user_xxxxxxxxxxxxxxx'
 // ─────────────────────────────────────────────────────────────────────────────
 
 const INFO_ITEMS = [
@@ -79,28 +79,28 @@ export default function Contact() {
     e.preventDefault();
     setStatus('sending');
 
-    // Load EmailJS dynamically
-    try {
-      const emailjs = await import('emailjs-com');
-      await emailjs.send(
-        EMAILJS_SERVICE_ID,
-        EMAILJS_TEMPLATE_ID,
-        {
-          from_name: form.name,
-          from_email: form.email,
-          phone: form.phone,
-          subject: form.subject,
-          message: form.message,
-          to_email: CONTACT_EMAIL,
-        },
-        EMAILJS_PUBLIC_KEY
-      );
-      setStatus('success');
-      setForm({ name: '', email: '', phone: '', subject: '', message: '' });
-    } catch (err) {
-      console.error('EmailJS error:', err);
-      setStatus('error');
-    }
+    // // Load EmailJS dynamically
+    // try {
+    //   const emailjs = await import('emailjs-com');
+    //   await emailjs.send(
+    //     EMAILJS_SERVICE_ID,
+    //     EMAILJS_TEMPLATE_ID,
+    //     {
+    //       from_name: form.name,
+    //       from_email: form.email,
+    //       phone: form.phone,
+    //       subject: form.subject,
+    //       message: form.message,
+    //       to_email: CONTACT_EMAIL,
+    //     },
+    //     EMAILJS_PUBLIC_KEY
+    //   );
+    //   setStatus('success');
+    //   setForm({ name: '', email: '', phone: '', subject: '', message: '' });
+    // } catch (err) {
+    //   console.error('EmailJS error:', err);
+    //   setStatus('error');
+    // }
   };
 
   return (
