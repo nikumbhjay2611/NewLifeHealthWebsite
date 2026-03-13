@@ -1,0 +1,70 @@
+export const products = [
+  {
+    id: 1,
+    name: "Electric Hospital Bed",
+    category: "Hospital Beds",
+    description: "Motorized adjustable hospital bed with head & foot elevation, safety rails and central locking wheels.",
+    imageSrc: "/photos/ElectricalBed.jpeg",
+    badge: "Most Popular",
+  },
+  {
+    id: 2,
+    name: "Manual Hospital Bed",
+    category: "Hospital Beds",
+    description: "Sturdy manual crank hospital bed with adjustable height, foldable side rails, and IV pole socket.",
+    imageSrc: "/photos/Manualbed.jpeg",
+    badge: null,
+  },
+  {
+    id: 3,
+    name: "Electric Wheelchair",
+    category: "Wheelchairs",
+    description: "Battery-powered electric wheelchair with joystick control, padded armrests and long battery life.",
+    imageSrc: "/photos/electricalwc.jpeg",
+    badge: "New Arrival",
+  },
+  {
+    id: 4,
+    name: "Manual Wheelchair",
+    category: "Wheelchairs",
+    description: "Lightweight foldable manual wheelchair with padded seat, anti-tip wheels and detachable footrests.",
+    imageSrc: "/photos/image13.jpeg",
+    badge: null,
+  },
+  {
+    id: 5,
+    name: "Walking Frame / Zimmer",
+    category: "Mobility Aids",
+    description: "Adjustable aluminium walking frame providing stability and balance support for patients and elderly.",
+    imageSrc: "/photos/walker.jpeg",
+    badge: null,
+  },
+  {
+    id: 6,
+    name: "Commode Chair",
+    category: "Patient Care",
+    description: "Sturdy steel commode chair with removable bucket, armrests, and height adjustability for bedside use.",
+    imageSrc: "/photos/commodechair.jpeg",
+    badge: null,
+  },
+  {
+    id: 7,
+    name: "Adult Diapers – Friends",
+    category: "Hygiene & Care",
+    description: "Super-absorbent adult diapers recommended by doctors. Available in M, L, XL sizes.",
+    imageSrc: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80",
+    badge: null,
+  },
+  {
+    id: 8,
+    name: "Oxygen Concentrator",
+    category: "Respiratory",
+    description: "Medical-grade home oxygen concentrator delivering 1-5 LPM with digital display and alarm system.",
+    imageSrc: "/photos/oxygen.jpeg",
+    badge: "Available on Rent",
+  },
+  // ADD NEW PRODUCTS BELOW:
+  // { id: 9, name: "", category: "", description: "", imageSrc: "", badge: null },
+];
+
+export const categories = ["All", ...new Set(products.map(p => p.category))];
