@@ -52,7 +52,7 @@ export const products = [
     name: "Adult Diapers – Friends",
     category: "Hygiene & Care",
     description: "Super-absorbent adult diapers recommended by doctors. Available in M, L, XL sizes.",
-    imageSrc: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80",
+    imageSrc: "/photos/adult_diapers.jpeg",
     badge: null,
   },
   {

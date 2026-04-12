@@ -53,7 +53,7 @@ export default function Footer() {
                 <path d="M16 8v16M8 16h16" stroke="var(--accent)" strokeWidth="2.5" strokeLinecap="round"/>
               </svg>
               <div>
-                <strong>Newlife</strong> Healthcare
+                <strong>Newlife</strong> <span>Healthcare</span>
                 <span>Equipment, Accessories & More</span>
               </div>
             </div>

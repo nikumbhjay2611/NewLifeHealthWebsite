@@ -27,7 +27,7 @@ export default function Hero() {
   const [animating, setAnimating] = useState(false);
 
   useEffect(() => {
-    const interval = setInterval(() => goTo((current + 1) % slides.length), 5000);
+    const interval = setInterval(() => goTo((current + 1) % slides.length), 15000);
     return () => clearInterval(interval);
   }, [current]);
 

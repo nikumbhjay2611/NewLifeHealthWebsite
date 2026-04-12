@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import './Contact.css';
 
-const CONTACT_EMAIL = 'anilsjadhav353@gmail.com';
+const CONTACT_EMAIL = 'newlifehealthcarepune@gmail.com';
 
 // ─── EmailJS Setup ────────────────────────────────────────────────────────────
 // 1. Sign up at https://www.emailjs.com (free tier: 200 emails/month)
@@ -23,7 +23,7 @@ const INFO_ITEMS = [
       </svg>
     ),
     label: "Phone",
-    value: "9665124471 / 9665224821",
+    value: "9665124471",
     link: "tel:9665124471",
   },
   {
